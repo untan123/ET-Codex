@@ -1,0 +1,6 @@
+{"list":[
+{"_t":"UnitConfig","_id":1001,"Type":1,"Position":[1,1,3],"Height":178,"Weight":68},
+{"_t":"UnitConfig","_id":1002,"Type":2,"Position":[2,3,5],"Height":179,"Weight":69},
+{"_t":"UnitConfig","_id":1003,"Type":3,"Position":[3,2,3],"Height":180,"Weight":70},
+{"_t":"UnitConfig","_id":1004,"Type":4,"Position":[4,5,2],"Height":181,"Weight":71},
+]}
